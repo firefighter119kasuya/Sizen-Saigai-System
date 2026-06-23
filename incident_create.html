@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+   content="width=device-width, initial-scale=1.0">
+
+<title>事案作成</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+
+<h2>自然災害システム</h2>
+
+<a href="dashboard.html">
+    トップ
+</a>
+
+<a href="incident_create.html">
+    新規事案作成
+</a>
+
+<a href="incident_history.html">
+    事案履歴
+</a>
+
+
+</div>
+
+<div class="content">
+
+
+<h1>新規事案作成</h1>
+
+<div class="form-card">
+
+    <label>事案名</label>
+
+    <input
+        type="text"
+        id="incidentName"
+        placeholder="例：台風6号対応">
+
+    <label>災害種別</label>
+
+    <select id="incidentType">
+
+        <option>台風</option>
+        <option>大雨</option>
+        <option>洪水</option>
+        <option>地震</option>
+        <option>林野火災</option>
+        <option>建物火災</option>
+        <option>警戒対応</option>
+        <option>イベント警備</option>
+
+    </select>
+
+    <label>発生日時</label>
+
+    <input
+        type="datetime-local"
+        id="incidentDate">
+
+    <label>概要</label>
+
+    <textarea
+        id="incidentMemo"
+        rows="5"
+        placeholder="概要を入力"></textarea>
+
+    <button onclick="createIncident()">
+        事案開始
+    </button>
+
+</div>
+
+
+</div>
+
+<script src="js/incident_create.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>出動履歴</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <div class="sidebar">
+
+        <h2>自然災害システム</h2>
+
+        <a href="vehicle.html">車両管理</a>
+
+        <a href="dispatch.html">動態管理</a>
+
+        <a href="history.html">出動履歴</a>
+
+        <a href="members.html">隊員管理</a>
+
+    </div>
+
+    <div class="content">
+
+        <h1>出動履歴</h1>
+
+        <div class="search-area">
+
+            <input
+                type="text"
+                id="keyword"
+                placeholder="車両名・住所・災害種別">
+
+            <button onclick="searchHistory()">
+                検索
+            </button>
+
+        </div>
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>日時</th>
+                    <th>災害種別</th>
+                    <th>場所</th>
+                    <th>車両</th>
+                    <th>状態</th>
+                </tr>
+
+            </thead>
+
+            <tbody id="historyTable">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <script src="js/history.js"></script>
+
+</body>
+
+</html>

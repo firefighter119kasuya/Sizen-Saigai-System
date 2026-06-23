@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>自然災害システム</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+```
+<div class="sidebar">
+
+    <h2>自然災害システム</h2>
+
+    <a href="dashboard.html">
+        トップ
+    </a>
+
+    <a href="incident_create.html">
+        新規事案作成
+    </a>
+
+    <a href="incident_history.html">
+        事案履歴
+    </a>
+
+    <button
+        class="logout-btn"
+        onclick="logout()">
+        ログアウト
+    </button>
+
+</div>
+
+<div class="content">
+
+    <h1>災害対応ダッシュボード</h1>
+
+    <div class="dashboard-card">
+
+        <h2>新規事案</h2>
+
+        <a
+            class="main-button"
+            href="incident_create.html">
+
+            事案作成
+
+        </a>
+
+    </div>
+
+    <div class="dashboard-card">
+
+        <h2>進行中事案</h2>
+
+        <div id="activeIncidents">
+
+            現在進行中の事案はありません
+
+        </div>
+
+    </div>
+
+    <div class="dashboard-card">
+
+        <h2>最近終了した事案</h2>
+
+        <div id="closedIncidents">
+
+            終了事案はありません
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+```
+
+</body>
+
+</html>

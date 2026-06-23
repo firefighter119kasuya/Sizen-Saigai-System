@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+
+<head>
+
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<title>隊員管理</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+
+<h2>自然災害システム</h2>
+
+<a href="vehicle.html">車両管理</a>
+
+<a href="dispatch.html">動態管理</a>
+
+<a href="history.html">出動履歴</a>
+
+<a href="members.html">隊員管理</a>
+
+
+</div>
+
+<div class="content">
+
+
+<h1>隊員管理</h1>
+
+<div class="member-form">
+
+    <input
+        type="text"
+        id="staffNo"
+        placeholder="職員番号">
+
+    <input
+        type="text"
+        id="memberName"
+        placeholder="氏名">
+
+    <input
+        type="text"
+        id="department"
+        placeholder="所属">
+
+    <input
+        type="text"
+        id="rank"
+        placeholder="階級">
+
+    <button onclick="addMember()">
+        登録
+    </button>
+
+</div>
+
+<hr>
+
+<table>
+
+    <thead>
+
+        <tr>
+
+            <th>職員番号</th>
+            <th>氏名</th>
+            <th>所属</th>
+            <th>階級</th>
+            <th>操作</th>
+
+        </tr>
+
+    </thead>
+
+    <tbody id="memberTable">
+
+    </tbody>
+
+</table>
+
+
+</div>
+
+<script src="js/members.js"></script>
+
+</body>
+
+</html>

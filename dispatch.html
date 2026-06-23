@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+
+<head>
+
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<title>動態管理</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+
+<h2>自然災害システム</h2>
+
+<a href="vehicle.html">車両管理</a>
+<a href="dispatch.html">動態管理</a>
+<a href="history.html">出動履歴</a>
+<a href="members.html">隊員管理</a>
+
+
+</div>
+
+<div class="content">
+
+
+<h1>動態管理</h1>
+
+<div class="dispatch-form">
+
+    <label>災害種別</label>
+
+    <select id="disaster">
+
+        <option>建物火災</option>
+        <option>林野火災</option>
+        <option>車両火災</option>
+        <option>救助</option>
+        <option>救急</option>
+        <option>PA</option>
+        <option>警戒</option>
+
+    </select>
+
+    <label>発生場所</label>
+
+    <input
+        type="text"
+        id="location"
+        placeholder="住所を入力">
+
+    <label>出動車両</label>
+
+    <select id="vehicle">
+
+        <option>指揮1</option>
+        <option>指揮2</option>
+        <option>粕南1</option>
+        <option>粕南2</option>
+        <option>粕南3</option>
+        <option>粕南4</option>
+        <option>粕南5</option>
+        <option>化学1</option>
+        <option>化学2</option>
+        <option>救助1</option>
+        <option>救助2</option>
+        <option>梯子1</option>
+        <option>支援1</option>
+        <option>支援2</option>
+        <option>救急1</option>
+        <option>救急2</option>
+        <option>救急3</option>
+        <option>救急4</option>
+        <option>救急5</option>
+        <option>救急6</option>
+        <option>救急7</option>
+        <option>救急8</option>
+
+    </select>
+
+    <button onclick="dispatchVehicle()">
+        出向登録
+    </button>
+
+</div>
+
+<hr>
+
+<h2>現在の動態</h2>
+
+<table>
+
+    <thead>
+
+        <tr>
+
+            <th>日時</th>
+            <th>災害</th>
+            <th>場所</th>
+            <th>車両</th>
+            <th>状態</th>
+            <th>操作</th>
+
+        </tr>
+
+    </thead>
+
+    <tbody id="dispatchTable">
+
+    </tbody>
+
+</table>
+
+
+</div>
+
+<script src="js/dispatch.js"></script>
+
+</body>
+
+</html>

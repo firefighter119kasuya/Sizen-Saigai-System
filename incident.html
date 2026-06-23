@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>事案管理</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <h2>自然災害システム</h2>
+
+    <a href="dashboard.html">
+        トップ
+    </a>
+
+    <a href="incident_create.html">
+        新規事案作成
+    </a>
+
+    <a href="incident_history.html">
+        事案履歴
+    </a>
+
+    
+  <button
+    class="logout-btn"
+    onclick="closeIncident()">
+
+    事案終了
+
+</button>
+
+</div>
+
+<div class="content">
+
+    <h1 id="incidentName">
+        事案名
+    </h1>
+
+    <div class="dashboard-card">
+
+        <h2>事案メニュー</h2>
+
+        <div class="vehicle-grid">
+
+            <div class="vehicle-card">
+
+                <h3>車両管理</h3>
+
+                <a
+                    class="main-button"
+                    href="vehicle.html">
+
+                    開く
+
+                </a>
+
+            </div>
+
+            <div class="vehicle-card">
+
+                <h3>動態管理</h3>
+
+                <a
+                    class="main-button"
+                    href="dispatch.html">
+
+                    開く
+
+                </a>
+
+            </div>
+
+            <div class="vehicle-card">
+
+                <h3>出動履歴</h3>
+
+                <a
+                    class="main-button"
+                    href="history.html">
+
+                    開く
+
+                </a>
+
+            </div>
+
+            <div class="vehicle-card">
+
+                <h3>隊員管理</h3>
+
+                <a
+                    class="main-button"
+                    href="members.html">
+
+                    開く
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/incident.js"></script>
+
+</body>
+
+</html>
